@@ -32,6 +32,14 @@
     "video_process_toggle": true,
     "deafult_encoder_is_HandBrake": null,
     "HandBrake_presets_path": "/Users/leejunho/.config/incoming/hevc-mp4.json",
+    "HandBrake_hw_decoding": true,
+    "parallel_encoding":{
+        "mode":"off",
+        "jobs":2,
+        "encode_engines":0,
+        "jobs_per_engine":3,
+        "max_jobs":8
+    },
     "output_video_ext": ".mp4",
     "ffmpeg": {
       "use_ffmpeg_toggle": false,
