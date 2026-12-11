@@ -53,9 +53,8 @@
     "remove_all_exif_data": false,
     "remove_only_gps_exif_data": false
   },
-  "archive_process": {
-    "archive_process_toggle": false,
-    "minimum_image_files_for_processing": 4,
-    "compress_after_process": false
+  "archive_process":{
+    "archive_process_toggle":false,
+    "compress_after_process":false
   }
 }
