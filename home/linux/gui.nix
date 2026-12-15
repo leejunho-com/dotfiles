@@ -51,6 +51,7 @@
             "C-d" = "delete";
             "C-k" = [ "S-end" "delete" ];
             "C-u" = [ "S-home" "delete" ];
+            "C-w" = "C-backspace";
             "C-S-f" = "S-right";
             "C-S-b" = "S-left";
             "C-S-n" = "S-down";
