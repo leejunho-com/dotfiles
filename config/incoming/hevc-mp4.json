@@ -13,15 +13,15 @@
       "AudioList" : [
         {
           "AudioBitrate" : 320,
-          "AudioCompressionLevel" : -1,
-          "AudioDitherMethod" : "auto",
           "AudioEncoder" : "ca_aac",
+          "AudioFilterList" : [
+
+          ],
           "AudioMixdown" : "7point1",
-          "AudioNormalizeMixLevel" : false,
           "AudioSamplerate" : "auto",
           "AudioTrackDRCSlider" : 0,
           "AudioTrackGainSlider" : 0,
-          "AudioTrackQuality" : -1,
+          "AudioTrackQuality" : -3,
           "AudioTrackQualityEnable" : false
         }
       ],
@@ -52,6 +52,8 @@
       "PictureCombDetectPreset" : "off",
       "PictureCropMode" : 0,
       "PictureDARWidth" : 1920,
+      "PictureDebandCustom" : "",
+      "PictureDebandPreset" : "off",
       "PictureDeblockCustom" : "strength=strong:thresh=20:blocksize=8",
       "PictureDeblockPreset" : "off",
       "PictureDeblockTune" : "medium",
@@ -60,7 +62,7 @@
       "PictureDeinterlacePreset" : "default",
       "PictureDenoiseCustom" : "",
       "PictureDenoiseFilter" : "off",
-      "PictureDenoisePreset" : "light",
+      "PictureDenoisePreset" : "off",
       "PictureDenoiseTune" : "none",
       "PictureDetelecine" : "off",
       "PictureDetelecineCustom" : "",
@@ -84,7 +86,7 @@
       "PictureRotate" : "angle=0:hflip=0",
       "PictureSharpenCustom" : "",
       "PictureSharpenFilter" : "off",
-      "PictureSharpenPreset" : "medium",
+      "PictureSharpenPreset" : "off",
       "PictureSharpenTune" : "none",
       "PictureTopCrop" : 0,
       "PictureUseMaximumSize" : true,
@@ -122,7 +124,7 @@
       "VideoPasshtruHDRDynamicMetadata" : "all",
       "VideoPreset" : "default",
       "VideoProfile" : "auto",
-      "VideoQualitySlider" : 65,
+      "VideoQualitySlider" : 50,
       "VideoQualityType" : 2,
       "VideoScaler" : "swscale",
       "VideoTune" : "",
@@ -131,7 +133,7 @@
       "x264UseAdvancedOptions" : false
     }
   ],
-  "VersionMajor" : 67,
+  "VersionMajor" : 78,
   "VersionMicro" : 0,
   "VersionMinor" : 0
 }
